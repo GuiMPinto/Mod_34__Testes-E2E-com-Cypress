@@ -1,0 +1,17 @@
+{
+  "name": "testes_cypress",
+  "version": "1.0.0",
+  "description": "Instalar o CYPRESS tecnologia to p to p. Usado para fazer testes do \r FRONT ao BACK.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cypress" : "cypress"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^12.6.0"
+  }
+}
