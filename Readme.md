@@ -57,3 +57,9 @@ cy.get('.todo-list li')
   .should('have.text', newItem)
 Verifica se tem 3 <li></li> e a última tenha o conteúdo 'have.text' e um valor para a variável
 {newItem}.  
+
+
+
+## VERSÃO 2
+Criar uma pasta chamada 'ebac-jobs' dentro da pasta 'e2e' para fazer os testes. Dentro 'e2e' criaremos o documento
+'home.cy.js'.  
