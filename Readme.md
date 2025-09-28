@@ -62,4 +62,11 @@ Verifica se tem 3 <li></li> e a última tenha o conteúdo 'have.text' e um valor
 
 ## VERSÃO 2
 Criar uma pasta chamada 'ebac-jobs' dentro da pasta 'e2e' para fazer os testes. Dentro 'e2e' criaremos o documento
-'home.cy.js'.  
+'home.cy.js'. A pasta 'ebac-jobs' é criada simultânea  
+
+## VERSÃO 3
+Vamos criar os testes para candidatar a vagas. Criaremos um novo documento na pasta 'ebac-jobs' chamado 'candidatura.cy.js'. 
+Utilizaremos um recurso do CYPRESS para retornar o elemento. Usa-se a mira que fica no canto superior esquerdo no aplicativo
+web. Clicando no elemento desejado o seu nome irá aparecer logo abaixo do ícone da mira. 
+
+
