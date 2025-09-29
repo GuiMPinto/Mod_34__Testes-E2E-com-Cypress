@@ -14,16 +14,7 @@ describe('Testes para candidatura', () => {
         // São 7 input os 4 de texto e 3 botão check
         cy.get('input').should('have.length', 7)
 
-        // cy.get('input[name="nome-completo"]').type('GuiPinto')
-        // cy.get('input[name="email"]').type('guipinto@admim.com')
-        // cy.get('input[name="telefone"]').type('00123456789')
-        // cy.get('input[name="endereco"]').type('Longe demais')
-
-        // // Para usar o 'checkbox' deve usar o atributo 'id'
-        // cy.get('#windows').check
-
-        // cy.get('select[name="escolaridade"]').select('outros')
-        // cy.get('.Aplicacao_button__tw2AE').click()
+        cy.screenshot('Formulario')
     })
 
     it('Deve preenchar o formulario de inscrição',() => {
@@ -47,6 +38,8 @@ describe('Testes para candidatura', () => {
             // O conteúdo da mensagem tem que ser 'Obrigado pela candidatura!' igual a mensagem padrão
             expect(mensagem).contain('Obrigado pela candidatura!')
         })
+
+        cy.screenshot('Preenchimento')
     })
     
 })

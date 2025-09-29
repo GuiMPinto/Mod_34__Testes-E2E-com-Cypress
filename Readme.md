@@ -69,4 +69,44 @@ Vamos criar os testes para candidatar a vagas. Criaremos um novo documento na pa
 Utilizaremos um recurso do CYPRESS para retornar o elemento. Usa-se a mira que fica no canto superior esquerdo no aplicativo
 web. Clicando no elemento desejado o seu nome irá aparecer logo abaixo do ícone da mira. 
 
+## VERSÃO 4
+npm run cypress run
+Comado que permita rodar o CYPRESS apenas no VS Code. O VS Code neste caso usa um navegador sem interface chamado
+ELECTRON que roda no terminal. É criado as seguintes pastas: fixtures, screenshots, support e videos. 
+
+* fixtures: ????
+* screenshots: Imagens com o relátorio dos testes 
+* support: ????
+* videos: Vidéos dos testes sendo feitos
+
+cy.screenshot('Nome da Imagem')
+Comando que deve ser colocado no final do teste que gera uma imagem do teste com o nome passado como 
+parâmetro 'Nome da Imagem' neste caso.
+
+npm i --save-dev mochawesome
+Comando que instala pacotes para criar relatórios.
+
+Para que seja possível criar os relatórios é necessário
+ir no documento 'cypress.config.js' e dentro do escopo de 'module.exports = defineConfig ({...})' entrar 
+com mais os seguintes atributos e valores: 
+
+  reporter:'mochawesome', // Reporta ao CYPRESS uso do MOCHAWESOME 
+  
+  // As configurações do MOCHAWESOME
+  reporterOptions: { 
+    reportDir: 'cypress/relatorio', // Local onde vai estar o arquivo
+    overwrite: true, // Toda vez que rodar os testes sobreescrever o relatório
+    html: true, // o relatório deve ser criado em html
+    json: false, // o relatório não deve em JSon.
+    timestamp: 'ddmmyyyy_HHMMss'  // dia mês ano _ Hora Minutos Segundos  
+  }
+
+npm run cypress run --reporter mochawesome
+Depois de feitas as devidas mudanças no documento entre com este comando para que os relatórios sejam 
+criados.
+
+
+
+
+
 
